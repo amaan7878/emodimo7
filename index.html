@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>emodimo7 — Fun Little Games</title>
+  <meta name="description" content="Play free, instant, fun mini-games on emodimo7. Snake, 2048, Memory Match, Tic-Tac-Toe, Reaction Test, and Flappy Neon — no downloads required." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- =========================================================
+       ADSTERRA AD #1: POPUNDER (TOP)
+       Paste your Adsterra Popunder <script> tag right below:
+       ========================================================= -->
+  <!-- [ADSTERRA_POPUNDER_SCRIPT_HERE] -->
+</head>
+<body>
+  <!-- Background Glow Orbs -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-icon">🎮</span>
+        <span class="logo-text">emodimo<span class="accent">7</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#games">Games</a>
+        <a href="#leaderboard">Best Scores</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Shell with Left & Right Skyscraper Ad Rails -->
+  <div class="page-shell" id="top">
+    <!-- Left Rail: ADSTERRA AD #8: 160x600 Banner -->
+    <aside class="ad-rail ad-rail-left" aria-label="Advertisement">
+      <div class="ad-sticky">
+        <div class="ad-slot ad-160x600" id="adsterra-160x600" data-ad-unit="Banner 160x600">
+          <!-- [ADSTERRA_BANNER_160x600_HERE] -->
+          <span class="ad-badge">AD · 160×600</span>
+          <span class="ad-hint">Adsterra Skyscraper</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Content -->
+    <main class="main-content">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-pill">✨ Free Instant Browser Games</div>
+        <h1>Play Fun Little Games on <span class="gradient-text">emodimo7</span></h1>
+        <p class="hero-sub">Quick, addictive mini-games built for instant fun. Pick a game and start playing right away — no sign-up, no downloads.</p>
+        <div class="hero-actions">
+          <a href="#games" class="btn btn-primary">Explore Games</a>
+          <button class="btn btn-ghost" id="randomGameBtn">🎲 Random Game</button>
+        </div>
+      </section>
+
+      <!-- ADSTERRA AD #4: 728x90 Leaderboard Banner -->
+      <div class="ad-row ad-row-leaderboard">
+        <div class="ad-slot ad-728x90" id="adsterra-728x90" data-ad-unit="Banner 728x90">
+          <!-- [ADSTERRA_BANNER_728x90_HERE] -->
+          <span class="ad-badge">AD · 728×90</span>
+          <span class="ad-hint">Adsterra Leaderboard Banner</span>
+        </div>
+      </div>
+
+      <!-- ADSTERRA AD #6: 320x50 Mobile Banner -->
+      <div class="ad-row ad-row-mobile">
+        <div class="ad-slot ad-320x50" id="adsterra-320x50" data-ad-unit="Banner 320x50">
+          <!-- [ADSTERRA_BANNER_320x50_HERE] -->
+          <span class="ad-badge">AD · 320×50</span>
+          <span class="ad-hint">Adsterra Mobile Banner</span>
+        </div>
+      </div>
+
+      <!-- Games Grid -->
+      <section class="games-section" id="games">
+        <div class="section-head">
+          <h2>🕹️ Pick a Game</h2>
+          <p>6 classic mini-games ready to play</p>
+        </div>
+
+        <div class="games-grid">
+          <article class="game-card" data-game="snake">
+            <div class="game-thumb thumb-snake">🐍</div>
+            <div class="game-info">
+              <div class="game-meta">
+                <h3>Neon Snake</h3>
+                <span class="tag">Arcade</span>
+              </div>
+              <p>Eat the glowing apples, grow longer, and don't hit the walls!</p>
+              <button class="btn-play" data-launch="snake">Play Now →</button>
+            </div>
+          </article>
+
+          <article class="game-card" data-game="2048">
+            <div class="game-thumb thumb-2048">🔢</div>
+            <div class="game-info">
+              <div class="game-meta">
+                <h3>2048</h3>
+                <span class="tag">Puzzle</span>
+              </div>
+              <p>Slide and merge matching tiles to reach the 2048 tile.</p>
+              <button class="btn-play" data-launch="2048">Play Now →</button>
+            </div>
+          </article>
+
+          <article class="game-card" data-game="memory">
+            <div class="game-thumb thumb-memory">🃏</div>
+            <div class="game-info">
+              <div class="game-meta">
+                <h3>Memory Match</h3>
+                <span class="tag">Brain</span>
+              </div>
+              <p>Flip cards and find all matching emoji pairs in fewest moves.</p>
+              <button class="btn-play" data-launch="memory">Play Now →</button>
+            </div>
+          </article>
+
+          <article class="game-card" data-game="tictactoe">
+            <div class="game-thumb thumb-ttt">❌</div>
+            <div class="game-info">
+              <div class="game-meta">
+                <h3>Tic-Tac-Toe</h3>
+                <span class="tag">Classic</span>
+              </div>
+              <p>Challenge a smart AI or play 2-player on the same device.</p>
+              <button class="btn-play" data-launch="tictactoe">Play Now →</button>
+            </div>
+          </article>
+
+          <article class="game-card" data-game="reaction">
+            <div class="game-thumb thumb-reaction">⚡</div>
+            <div class="game-info">
+              <div class="game-meta">
+                <h3>Reaction Test</h3>
+                <span class="tag">Reflex</span>
+              </div>
+              <p>Wait for green and click as fast as you can. Beat your ms!</p>
+              <button class="btn-play" data-launch="reaction">Play Now →</button>
+            </div>
+          </article>
+
+          <article class="game-card" data-game="flappy">
+            <div class="game-thumb thumb-flappy">🐦</div>
+            <div class="game-info">
+              <div class="game-meta">
+                <h3>Flappy Neon</h3>
+                <span class="tag">Endless</span>
+              </div>
+              <p>Tap or press Space to fly through glowing neon pipes.</p>
+              <button class="btn-play" data-launch="flappy">Play Now →</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ADSTERRA AD #5: 468x60 Banner -->
+      <div class="ad-row ad-row-468">
+        <div class="ad-slot ad-468x60" id="adsterra-468x60" data-ad-unit="Banner 468x60">
+          <!-- [ADSTERRA_BANNER_468x60_HERE] -->
+          <span class="ad-badge">AD · 468×60</span>
+          <span class="ad-hint">Adsterra Mid-Page Banner</span>
+        </div>
+      </div>
+
+      <!-- Best Scores Section -->
+      <section class="scores-section" id="leaderboard">
+        <div class="section-head">
+          <h2>🏆 Your Best Scores</h2>
+          <p>Saved automatically in your browser</p>
+        </div>
+        <div class="scores-grid" id="scoresGrid"></div>
+      </section>
+
+      <!-- ADSTERRA AD #3: Native Banner -->
+      <section class="ad-row ad-row-native" aria-label="Sponsored content">
+        <div class="ad-slot ad-native" id="adsterra-native-banner" data-ad-unit="Native Banner">
+          <!-- [ADSTERRA_NATIVE_BANNER_HERE] -->
+          <span class="ad-badge">AD · Native Banner</span>
+          <span class="ad-hint">Adsterra Native Banner Container</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Right Rail: ADSTERRA AD #9 (160x300) + ADSTERRA AD #7 (300x250) -->
+    <aside class="ad-rail ad-rail-right" aria-label="Advertisement">
+      <div class="ad-sticky">
+        <div class="ad-slot ad-160x300" id="adsterra-160x300" data-ad-unit="Banner 160x300">
+          <!-- [ADSTERRA_BANNER_160x300_HERE] -->
+          <span class="ad-badge">AD · 160×300</span>
+          <span class="ad-hint">Adsterra Side Banner</span>
+        </div>
+
+        <div class="ad-slot ad-300x250" id="adsterra-300x250" data-ad-unit="Banner 300x250">
+          <!-- [ADSTERRA_BANNER_300x250_HERE] -->
+          <span class="ad-badge">AD · 300×250</span>
+          <span class="ad-hint">Adsterra Medium Rectangle</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🎮</span>
+        <span class="logo-text">emodimo<span class="accent">7</span></span>
+      </div>
+      <p>© <span id="year"></span> emodimo7 — Fun little browser games. Built for instant play.</p>
+    </div>
+  </footer>
+
+  <!-- Game Arena Modal -->
+  <div class="modal-backdrop" id="gameModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 id="modalTitle">Game</h2>
+        <div class="modal-stats" id="modalStats"></div>
+        <button class="modal-close" id="closeModalBtn" aria-label="Close game">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+  <!-- =========================================================
+       ADSTERRA AD #2: SOCIAL BAR (TOP)
+       Paste your Adsterra Social Bar <script> tag right below:
+       ========================================================= -->
+  <!-- [ADSTERRA_SOCIAL_BAR_SCRIPT_HERE] -->
+</body>
+</html>
