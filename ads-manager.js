@@ -13,22 +13,39 @@
     return 'mobile';
   }
 
+  function findExistingAdsuxScript() {
+    return document.querySelector('script[data-adsux-global="true"], script[src*="cdn.adsux.com/request/"]');
+  }
+
+  function hasAdsuxGlobalScript(cfg) {
+    if (!cfg || !cfg.enabled) return false;
+    if (window.__ADSUX_GLOBAL_LOADED__) return true;
+    if (findExistingAdsuxScript()) return true;
+    return Boolean(cfg.globalScript && cfg.globalScript.src);
+  }
+
+  function hideAllAdsuxSpaces() {
+    document.querySelectorAll('.adsux-slot').forEach(function (el) {
+      el.style.display = 'none';
+    });
+  }
+
   function ensureAdsuxGlobalScript(cfg) {
     try {
-      if (!cfg || !cfg.enabled) return;
-      if (window.__ADSUX_GLOBAL_LOADED__) return;
+      if (!cfg || !cfg.enabled) return false;
+      if (window.__ADSUX_GLOBAL_LOADED__) return true;
 
       // Check if user already pasted the Adsux script tag in <head>
-      var existing = document.querySelector('script[data-adsux-global="true"]');
+      var existing = findExistingAdsuxScript();
       if (existing) {
         window.__ADSUX_GLOBAL_LOADED__ = true;
-        return;
+        return true;
       }
 
       var scriptCfg = cfg.globalScript || {};
       if (!scriptCfg.src) {
         // Global script URL not configured yet; fail silently without breaking site
-        return;
+        return false;
       }
 
       var s = document.createElement('script');
@@ -42,12 +59,15 @@
         });
       }
       s.onerror = function () {
-        // Never let ad script failure crash the application
+        // Never let ad script failure crash the application; collapse empty Adsux spaces
+        window.__ADSUX_GLOBAL_FAILED__ = true;
+        hideAllAdsuxSpaces();
       };
       document.head.appendChild(s);
       window.__ADSUX_GLOBAL_LOADED__ = true;
+      return true;
     } catch (_) {
-      // Fail-safe isolation
+      return false;
     }
   }
 
@@ -114,14 +134,16 @@
       if (!config || !config.adsux) return;
 
       var adsuxCfg = config.adsux;
-      if (!adsuxCfg.enabled) {
-        document.querySelectorAll('.adsux-slot').forEach(function (el) {
-          el.style.display = 'none';
-        });
+      if (!adsuxCfg.enabled || window.__ADSUX_GLOBAL_FAILED__ || !hasAdsuxGlobalScript(adsuxCfg)) {
+        hideAllAdsuxSpaces();
         return;
       }
 
-      ensureAdsuxGlobalScript(adsuxCfg);
+      var loaded = ensureAdsuxGlobalScript(adsuxCfg);
+      if (!loaded) {
+        hideAllAdsuxSpaces();
+        return;
+      }
 
       var bp = getBreakpoint();
       var spaces = adsuxCfg.spaces || {};
