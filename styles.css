@@ -604,38 +604,3 @@ canvas.game-canvas {
   .memory-grid { grid-template-columns: repeat(4, 62px); }
   .mem-card { width: 62px; height: 62px; }
 }
-
-/* Adsux Responsive Containers */
-.adsux-slot {
-  max-width: 100%;
-  margin: 0 auto;
-  overflow: hidden;
-}
-
-.adsux-unit {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  max-width: 100%;
-}
-
-.games-grid-ad-break {
-  grid-column: 1 / -1;
-  display: flex;
-  justify-content: center;
-  padding: 6px 0;
-}
-
-.modal-ad-wrap {
-  display: flex;
-  justify-content: center;
-  padding: 10px 16px 0;
-}
-
-.modal-ad-wrap-bottom {
-  padding: 0 16px 14px;
-}
-
-.modal-ad-slot {
-  max-width: 100%;
-}
