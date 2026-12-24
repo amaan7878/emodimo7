@@ -138,8 +138,8 @@ body {
 }
 
 .ad-slot {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px dashed rgba(124, 92, 255, 0.35);
+  background: transparent;
+  border: none;
   border-radius: 12px;
   display: flex;
   flex-direction: column;
