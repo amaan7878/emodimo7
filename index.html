@@ -16,6 +16,13 @@
        ========================================================= -->
   <!-- ADSTERRA AD #1: POPUNDER (TOP) -->
   <script data-cfasync="false" src="https://abscloud.org/1/0d051a3b01f6fd3b6fb05cfada508c07"></script>
+
+  <!-- =========================================================
+       ADSUX GLOBAL SCRIPT
+       Paste your exact Adsux global <script> tag right below
+       (add data-adsux-global="true" or set src in ad-config.js):
+       ========================================================= -->
+  <!-- [ADSUX_GLOBAL_SCRIPT_HERE] -->
 </head>
 <body>
   <!-- Background Glow Orbs -->
@@ -54,6 +61,9 @@
           </script>
           <script data-cfasync="false" src="https://bauval.org/22/135fe617d11299f0d62c00dde02f7e41"></script>
         </div>
+
+        <!-- ADSUX LEFT RAIL -->
+        <div class="ad-slot adsux-slot" id="adsux-rail-left" data-ad-network="adsux" aria-label="Advertisement"></div>
       </div>
     </aside>
 
@@ -69,6 +79,11 @@
           <button class="btn btn-ghost" id="randomGameBtn">🎲 Random Game</button>
         </div>
       </section>
+
+      <!-- ADSUX HOMEPAGE TOP BANNER -->
+      <div class="ad-row adsux-row">
+        <div class="ad-slot adsux-slot" id="adsux-home-top" data-ad-network="adsux" aria-label="Advertisement"></div>
+      </div>
 
       <!-- ADSTERRA AD #4: 728x90 Leaderboard Banner -->
       <div class="ad-row ad-row-leaderboard">
@@ -148,6 +163,11 @@
             </div>
           </article>
 
+          <!-- ADSUX BETWEEN GAME LISTINGS -->
+          <div class="games-grid-ad-break">
+            <div class="ad-slot adsux-slot" id="adsux-games-grid-break" data-ad-network="adsux" aria-label="Advertisement"></div>
+          </div>
+
           <article class="game-card" data-game="tictactoe">
             <div class="game-thumb thumb-ttt">❌</div>
             <div class="game-info">
@@ -203,6 +223,11 @@
         </div>
       </div>
 
+      <!-- ADSUX MID-CONTENT BANNER -->
+      <div class="ad-row adsux-row">
+        <div class="ad-slot adsux-slot" id="adsux-mid-content" data-ad-network="adsux" aria-label="Advertisement"></div>
+      </div>
+
       <!-- Best Scores Section -->
       <section class="scores-section" id="leaderboard">
         <div class="section-head">
@@ -220,6 +245,11 @@
           <div id="container-9b91d6e0527013b7f0ec0493a351d2f5"></div>
         </div>
       </section>
+
+      <!-- ADSUX HOMEPAGE BOTTOM BANNER -->
+      <div class="ad-row adsux-row">
+        <div class="ad-slot adsux-slot" id="adsux-home-bottom" data-ad-network="adsux" aria-label="Advertisement"></div>
+      </div>
     </main>
 
     <!-- Right Rail: ADSTERRA AD #9 (160x300) + ADSTERRA AD #7 (300x250) -->
@@ -252,6 +282,9 @@
           </script>
           <script data-cfasync="false" src="https://bauval.org/22/89f901f30ed08dd5b624ab07e48365eb"></script>
         </div>
+
+        <!-- ADSUX RIGHT RAIL -->
+        <div class="ad-slot adsux-slot" id="adsux-rail-right" data-ad-network="adsux" aria-label="Advertisement"></div>
       </div>
     </aside>
   </div>
@@ -275,11 +308,21 @@
         <div class="modal-stats" id="modalStats"></div>
         <button class="modal-close" id="closeModalBtn" aria-label="Close game">✕</button>
       </div>
+      <!-- ADSUX GAME CONTAINER TOP BANNER -->
+      <div class="modal-ad-wrap">
+        <div class="ad-slot adsux-slot modal-ad-slot" id="adsux-game-top" data-ad-network="adsux" aria-label="Advertisement"></div>
+      </div>
       <div class="modal-body" id="modalBody"></div>
+      <!-- ADSUX GAME CONTAINER BOTTOM BANNER -->
+      <div class="modal-ad-wrap modal-ad-wrap-bottom">
+        <div class="ad-slot adsux-slot modal-ad-slot" id="adsux-game-bottom" data-ad-network="adsux" aria-label="Advertisement"></div>
+      </div>
     </div>
   </div>
 
   <script src="app.js"></script>
+  <script src="ad-config.js" defer></script>
+  <script src="ads-manager.js" defer></script>
 
   <!-- =========================================================
        ADSTERRA AD #2: SOCIAL BAR (TOP)
